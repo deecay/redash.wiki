@@ -1,2 +1,5 @@
 Welcome to the redash wiki!
-    const zMax = max(map(series.data, d => d.zVal));    plotlySeries.zmax = plotlySeries.zmax || zMax;
+
+`    zauto: !(options.rangeZMin || options.rangeZMax),
+    zmin: options.rangeZMin == 0 ? undefined : options.rangeZMin,
+    zmax: options.rangeZMax == 0 ? undefined : options.rangeZMax`
